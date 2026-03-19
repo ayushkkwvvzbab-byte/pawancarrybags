@@ -1,0 +1,2558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawan Carry Bags - Premium Eco-Friendly Bags Manufacturer</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Pawan Carry Bags - Premium manufacturer of eco-friendly non-woven bags, carry bags, paper bags, and plastic bags. Sustainable packaging solutions since 2014.">
+    <meta name="keywords" content="eco-friendly bags, non-woven bags, carry bags, paper bags, plastic bags, sustainable packaging, Pawan Carry Bags">
+    <meta name="author" content="Pawan Carry Bags">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Pawan Carry Bags - Premium Eco-Friendly Bags">
+    <meta property="og:description" content="Manufacturer of premium quality eco-friendly bags. Sustainable packaging solutions for your business.">
+    <meta property="og:image" content="" id="ogImage">
+    <meta property="og:url" content="https://www.pawancarrybags.com">
+    
+    <!-- Fonts and Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* Premium Light Green Color Scheme */
+        :root {
+            --primary-green: #2ecc71;
+            --light-green: #d5f5e3;
+            --medium-green: #82e0aa;
+            --dark-green: #27ae60;
+            --forest-green: #1e8449;
+            --accent-green: #58d68d;
+            --soft-cream: #fef9e7;
+            --pure-white: #ffffff;
+            --off-white: #f8f9fa;
+            --light-gray: #ecf0f1;
+            --medium-gray: #bdc3c7;
+            --dark-gray: #2c3e50;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --shadow-sm: 0 4px 6px rgba(46, 204, 113, 0.1);
+            --shadow-md: 0 10px 30px rgba(46, 204, 113, 0.15);
+            --shadow-lg: 0 20px 40px rgba(46, 204, 113, 0.2);
+            --gradient-green: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            --gradient-light: linear-gradient(135deg, #d5f5e3 0%, #a9dfbf 100%);
+            --border-radius-sm: 12px;
+            --border-radius-md: 20px;
+            --border-radius-lg: 30px;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0fff4 0%, #dcffe4 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--light-green);
+            border-radius: 10px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--gradient-green);
+            border-radius: 10px;
+            border: 3px solid var(--light-green);
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--dark-green);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        /* Loading Overlay */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        
+        .loading-overlay.active {
+            display: flex;
+        }
+        
+        .premium-spinner {
+            width: 80px;
+            height: 80px;
+            border: 5px solid var(--light-green);
+            border-top: 5px solid var(--primary-green);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            box-shadow: var(--shadow-md);
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Premium Navigation */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary-green);
+        }
+        
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+        
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-wrapper {
+            position: relative;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--gradient-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 3px solid var(--primary-green);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .logo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .brand-text h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: var(--gradient-green);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 5px;
+        }
+        
+        .brand-text p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            letter-spacing: 1px;
+        }
+        
+        /* Premium Navigation Menu */
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 1rem;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transition);
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-green);
+            transition: var(--transition);
+            border-radius: 3px;
+        }
+        
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary-green);
+        }
+        
+        .admin-login-btn {
+            background: var(--gradient-green);
+            color: white !important;
+            padding: 12px 25px !important;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition) !important;
+        }
+        
+        .admin-login-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .admin-login-btn::after {
+            display: none !important;
+        }
+        
+        /* Mobile Menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger span {
+            width: 30px;
+            height: 4px;
+            background: var(--primary-green);
+            margin: 3px 0;
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(8px, -8px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: 120px 0;
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.1) 0%, rgba(39, 174, 96, 0.2) 100%);
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(46, 204, 113, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: var(--gradient-green);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-sm);
+            animation: fadeInDown 1s ease;
+        }
+        
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .hero-content h1 span {
+            background: var(--gradient-green);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-content p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Premium Search Section */
+        .search-wrapper {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 60px;
+            padding: 10px;
+            box-shadow: var(--shadow-lg);
+            max-width: 700px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+        
+        .search-container {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        
+        .search-input-wrapper {
+            flex: 3;
+            position: relative;
+        }
+        
+        .search-input-wrapper i {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-green);
+            font-size: 1.1rem;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 18px 18px 18px 50px;
+            border: 2px solid transparent;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            transition: var(--transition);
+            background: var(--off-white);
+        }
+        
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            background: white;
+            box-shadow: 0 0 0 5px rgba(46, 204, 113, 0.1);
+        }
+        
+        .category-select-wrapper {
+            flex: 2;
+            position: relative;
+        }
+        
+        .category-select-wrapper i {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-green);
+            z-index: 1;
+        }
+        
+        .category-filter {
+            width: 100%;
+            padding: 18px 18px 18px 50px;
+            border: 2px solid transparent;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            background: var(--off-white);
+            cursor: pointer;
+            appearance: none;
+            transition: var(--transition);
+        }
+        
+        .category-filter:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            background: white;
+            box-shadow: 0 0 0 5px rgba(46, 204, 113, 0.1);
+        }
+        
+        /* Active Filters */
+        .active-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+            justify-content: center;
+        }
+        
+        .filter-tag {
+            background: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--primary-green);
+            animation: slideIn 0.3s ease;
+        }
+        
+        .filter-tag i {
+            cursor: pointer;
+            color: var(--primary-green);
+            transition: var(--transition);
+        }
+        
+        .filter-tag i:hover {
+            color: #e74c3c;
+            transform: scale(1.1);
+        }
+        
+        .clear-filters {
+            color: var(--primary-green);
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: underline;
+            transition: var(--transition);
+            display: inline-block;
+            margin-top: 15px;
+        }
+        
+        .clear-filters:hover {
+            color: var(--dark-green);
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            padding: 80px 0;
+            background: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stats-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient-green);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: 30px;
+            background: var(--light-green);
+            border-radius: var(--border-radius-md);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-green);
+            transform: translateX(-100%);
+            transition: var(--transition);
+        }
+        
+        .stat-item:hover::before {
+            transform: translateX(0);
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .stat-icon {
+            font-size: 3rem;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+        
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            background: var(--gradient-green);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+        
+        /* Products Section */
+        .products-section {
+            padding: 100px 0;
+            background: var(--off-white);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-subtitle {
+            display: inline-block;
+            background: var(--light-green);
+            color: var(--dark-green);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+        
+        .section-title span {
+            background: var(--gradient-green);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .section-description {
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        
+        /* Premium Product Cards */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            border: 2px solid transparent;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-green);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gradient-green);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .product-image {
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .product-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.1) 100%);
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .product-card:hover .product-image::after {
+            opacity: 1;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+        
+        .product-info {
+            padding: 25px;
+            position: relative;
+        }
+        
+        .product-category {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .product-category[data-category] {
+            background: var(--category-bg, #d5f5e3);
+            color: var(--category-text, #27ae60);
+        }
+        
+        .product-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+        
+        .product-description {
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        
+        .product-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 2px dashed var(--light-gray);
+        }
+        
+        .product-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+        
+        .product-stock {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        
+        .product-stock i {
+            color: var(--primary-green);
+            margin-right: 5px;
+        }
+        
+        /* Featured Products */
+        .featured-products {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--light-green) 0%, white 100%);
+        }
+        
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial-card {
+            background: var(--off-white);
+            padding: 40px;
+            border-radius: var(--border-radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            position: relative;
+            border: 2px solid transparent;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-green);
+        }
+        
+        .quote-icon {
+            font-size: 3rem;
+            color: var(--primary-green);
+            opacity: 0.3;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--gradient-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .author-info h4 {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+        
+        .author-info p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .rating {
+            color: #f1c40f;
+            margin-top: 5px;
+        }
+        
+        /* Newsletter Section */
+        .newsletter-section {
+            padding: 100px 0;
+            background: var(--gradient-green);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .newsletter-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.1"><path d="M20 20 L80 20 L80 80 L20 80 Z" fill="none" stroke="white" stroke-width="2"/><circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2"/></svg>');
+            background-size: 60px;
+        }
+        
+        .newsletter-content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .newsletter-content h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .newsletter-content p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            gap: 15px;
+            background: rgba(255,255,255,0.1);
+            padding: 10px;
+            border-radius: 60px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .newsletter-input {
+            flex: 1;
+            padding: 18px 25px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            background: rgba(255,255,255,0.9);
+        }
+        
+        .newsletter-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 5px rgba(255,255,255,0.3);
+        }
+        
+        .newsletter-btn {
+            padding: 18px 35px;
+            background: var(--dark-green);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+        
+        .newsletter-btn:hover {
+            background: var(--forest-green);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            padding: 100px 0;
+            background: var(--off-white);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: var(--border-radius-md);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-green);
+        }
+        
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--light-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            color: var(--primary-green);
+            transition: var(--transition);
+        }
+        
+        .contact-card:hover .contact-icon {
+            background: var(--gradient-green);
+            color: white;
+            transform: rotateY(180deg);
+        }
+        
+        .contact-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+        
+        .contact-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        /* Map Section */
+        .map-section {
+            padding: 0 0 100px 0;
+        }
+        
+        .map-container {
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 5px solid white;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 80px 0 30px;
+            position: relative;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-green);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--primary-green);
+        }
+        
+        .footer-col p {
+            color: #bdc3c7;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background: var(--primary-green);
+            transform: translateY(-5px);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-green);
+            transform: translateX(5px);
+        }
+        
+        .footer-links a i {
+            font-size: 0.8rem;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #bdc3c7;
+        }
+        
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #25d366, #128C7E);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 35px;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(360deg);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 40px;
+            left: 40px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-green);
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            z-index: 999;
+            transition: var(--transition);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .back-to-top.show {
+            display: flex;
+        }
+        
+        /* Product Modal */
+        .product-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+        
+        .product-modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .modal-content {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            max-width: 900px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            animation: slideUp 0.4s ease;
+        }
+        
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: var(--light-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark-green);
+            transition: var(--transition);
+            z-index: 10;
+        }
+        
+        .modal-close:hover {
+            background: #e74c3c;
+            color: white;
+            transform: rotate(90deg);
+        }
+        
+        .modal-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .modal-image {
+            padding: 30px;
+            background: var(--light-green);
+        }
+        
+        .modal-image img {
+            width: 100%;
+            border-radius: var(--border-radius-md);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .modal-details {
+            padding: 40px 40px 40px 0;
+        }
+        
+        .modal-details h2 {
+            font-size: 2.5rem;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+        
+        .modal-category {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .modal-category[data-category] {
+            background: var(--category-bg, #d5f5e3);
+            color: var(--category-text, #27ae60);
+        }
+        
+        .modal-description {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .modal-meta {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: var(--off-white);
+            border-radius: var(--border-radius-md);
+        }
+        
+        .modal-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+        
+        .modal-stock {
+            color: var(--text-light);
+        }
+        
+        .modal-stock i {
+            color: var(--primary-green);
+            margin-right: 5px;
+        }
+        
+        .modal-actions {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .modal-btn {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .modal-btn.whatsapp {
+            background: #25d366;
+            color: white;
+        }
+        
+        .modal-btn.call {
+            background: var(--primary-green);
+            color: white;
+        }
+        
+        .modal-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .pagination-btn {
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: white;
+            color: var(--text-dark);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .pagination-btn:hover:not(:disabled) {
+            background: var(--gradient-green);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .pagination-btn.active {
+            background: var(--gradient-green);
+            color: white;
+        }
+        
+        .pagination-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        /* Empty State */
+        .empty-products {
+            text-align: center;
+            padding: 80px 20px;
+            background: white;
+            border-radius: var(--border-radius-lg);
+            grid-column: 1 / -1;
+        }
+        
+        .empty-products i {
+            font-size: 5rem;
+            color: var(--light-green);
+            margin-bottom: 20px;
+        }
+        
+        .empty-products h3 {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+        
+        .empty-products p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: 30px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px 25px;
+            box-shadow: var(--shadow-lg);
+            display: none;
+            align-items: center;
+            gap: 10px;
+            z-index: 9999;
+            border-left: 5px solid var(--primary-green);
+            animation: slideInRight 0.3s ease;
+        }
+        
+        .toast.show {
+            display: flex;
+        }
+        
+        .toast i {
+            font-size: 1.3rem;
+            color: var(--primary-green);
+        }
+        
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background: white;
+                flex-direction: column;
+                justify-content: center;
+                transition: 0.5s;
+                box-shadow: var(--shadow-lg);
+                z-index: 1000;
+            }
+            
+            .nav-menu.active {
+                right: 0;
+            }
+            
+            .search-container {
+                flex-direction: column;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .modal-body {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-details {
+                padding: 30px;
+            }
+            
+            .modal-image {
+                padding: 30px 30px 0;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+                background: transparent;
+                padding: 0;
+            }
+            
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                font-size: 30px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                left: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 20px;
+            }
+            
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .brand-text h1 {
+                font-size: 1.3rem;
+            }
+            
+            .brand-text p {
+                font-size: 0.7rem;
+            }
+            
+            .logo-wrapper {
+                width: 50px;
+                height: 50px;
+            }
+            
+            .logo-wrapper i {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="premium-spinner"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo-wrapper" id="logoContainer">
+                    <img id="navLogo" src="https://via.placeholder.com/70x70/2ecc71/ffffff?text=PCB" alt="Pawan Carry Bags Logo">
+                </div>
+                <div class="brand-text">
+                    <h1 id="businessName">Pawan Carry Bags</h1>
+                    <p id="businessTagline">ECO-FRIENDLY PACKAGING SOLUTIONS</p>
+                </div>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="active">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About Us</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+                <a href="login.html" class="admin-login-btn">
+                    <i class="fas fa-lock"></i> Admin Panel
+                </a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge" data-aos="fade-down">
+                    <i class="fas fa-leaf"></i> <span id="heroBadge">Eco-Friendly Since 2014</span>
+                </span>
+                
+                <h1 data-aos="fade-up">
+                    Premium Quality <span>Eco-Friendly</span><br>
+                    <span id="heroTitle">Carry Bags for Every Need</span>
+                </h1>
+                
+                <p data-aos="fade-up" data-aos-delay="100" id="heroDescription">
+                    Discover our extensive range of sustainable, durable, and stylish bags<br>
+                    perfect for retail, events, and daily use.
+                </p>
+                
+                <div class="search-wrapper" data-aos="fade-up" data-aos-delay="200">
+                    <div class="search-container">
+                        <div class="search-input-wrapper">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="searchInput" placeholder="Search products..." class="search-input">
+                        </div>
+                        
+                        <div class="category-select-wrapper">
+                            <i class="fas fa-filter"></i>
+                            <select id="categoryFilter" class="category-filter">
+                                <option value="all">All Categories</option>
+                                <!-- Categories will be loaded dynamically -->
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Active Filters -->
+                <div class="active-filters" id="activeFilters"></div>
+                <span class="clear-filters" id="clearFilters">Clear All Filters</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="stat-number" id="productCount">0</div>
+                    <div class="stat-label">Products</div>
+                </div>
+                
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <div class="stat-number" id="categoryCount">0</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+                
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">OUR COLLECTION</span>
+                <h2 class="section-title">Premium <span>Products</span></h2>
+                <p class="section-description">
+                    Explore our wide range of high-quality, eco-friendly bags designed to meet all your packaging needs
+                </p>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here dynamically -->
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination" id="pagination"></div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">TOP PICKS</span>
+                <h2 class="section-title">Featured <span>Products</span></h2>
+                <p class="section-description">
+                    Most popular products loved by our customers
+                </p>
+            </div>
+            
+            <div class="products-grid" id="featuredProductsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">CLIENT FEEDBACK</span>
+                <h2 class="section-title">What Our <span>Clients Say</span></h2>
+                <p class="section-description">
+                    Don't just take our word for it - hear from our satisfied customers
+                </p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Excellent quality bags! Pawan Carry Bags has been our trusted supplier for 3 years. Their non-woven bags are durable and eco-friendly. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <h4>Rajesh Sharma</h4>
+                            <p>Retail Store Owner</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Best carry bags in the market. Great quality and timely delivery. The team is very professional and understanding of requirements."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div class="author-info">
+                            <h4>Priya Patel</h4>
+                            <p>Event Organizer</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Amazing variety of bags. The paper bags are perfect for our boutique. Very professional service and competitive pricing."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Amit Kumar</h4>
+                            <p>Boutique Owner</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">ABOUT US</span>
+                <h2 class="section-title">Leading <span>Manufacturer</span> of<br>Eco-Friendly Bags</h2>
+                <p class="section-description">
+                    With over a decade of experience, we've been providing sustainable packaging solutions to businesses across India.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card" data-aos="fade-up">
+                    <div class="contact-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Eco-Friendly</h3>
+                    <p>100% sustainable and biodegradable materials</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>Rigorous quality control for every product</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Timely delivery across India</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer support team</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content" data-aos="zoom-in">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get updates about new products, special offers, and industry insights</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter-btn">
+                        <i class="fas fa-paper-plane"></i> Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">GET IN TOUCH</span>
+                <h2 class="section-title">Contact <span>Us</span></h2>
+                <p class="section-description">
+                    Have questions? We're here to help. Reach out to us anytime.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card" data-aos="fade-up">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p id="contactPhone">+91 9919745494</p>
+                    <p id="contactPhone2">+91 9919745494</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p id="contactEmail">prianshurajvanshi6@gmail.com</p>
+                    <p id="contactEmail2">prianshurajvanshi6@gmail.com</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Address</h3>
+                    <p id="contactAddress">443/173 Mishri Bagh,<br>Thakurganj, Lucknow</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Business Hours</h3>
+                    <p>Mon-Sat: 9:00 AM - 7:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="map-container" data-aos="fade-up">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.517839446827!2d80.933704!3d26.846693!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd2b9f1b4b4b%3A0x9a8a3f5c5b5c5b5c!2sThakurganj%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 id="footerBusinessName">Pawan Carry Bags</h3>
+                    <p id="footerDescription">Your trusted partner for premium quality eco-friendly bags. Manufacturing sustainable packaging solutions since 2014.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#products"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Categories</h3>
+                    <ul class="footer-links" id="footerCategories">
+                        <!-- Categories will be loaded dynamically -->
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> <span id="footerPhone">+91 9919745494</span></li>
+                        <li><i class="fas fa-envelope"></i> <span id="footerEmail">prianshurajvanshi6@gmail.com</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span id="footerAddress">443/173 Mishri Bagh, Thakurganj, Lucknow</span></li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9am - 7pm</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> <span id="footerCopyrightName">Pawan Carry Bags</span>. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary-green);"></i> for the environment</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919919745494?text=Hello%20Pawan%20Carry%20Bags,%20I'm%20interested%20in%20your%20products" 
+       class="whatsapp-float" 
+       target="_blank"
+       title="Chat with us on WhatsApp"
+       id="whatsappLink">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="Product Image">
+                </div>
+                <div class="modal-details">
+                    <span id="modalProductCategory" class="modal-category"></span>
+                    <h2 id="modalProductTitle"></h2>
+                    <p id="modalProductDescription" class="modal-description"></p>
+                    
+                    <div class="modal-meta">
+                        <div>
+                            <div class="modal-price" id="modalProductPrice"></div>
+                            <div class="modal-stock" id="modalProductStock"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <a href="#" class="modal-btn whatsapp" target="_blank" id="modalWhatsappLink">
+                            <i class="fab fa-whatsapp"></i> Inquiry on WhatsApp
+                        </a>
+                        <a href="#" class="modal-btn call" id="modalCallLink">
+                            <i class="fas fa-phone"></i> Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Firebase Script -->
+    <script type="module">
+        // Import Firebase modules
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js";
+        import { 
+            getDatabase, 
+            ref, 
+            onValue 
+        } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-database.js";
+        
+        // Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyA2zCjiX_qiS8nZJDdcw8a21Xn2GoXjzss",
+            authDomain: "carry-bag-pawan2.firebaseapp.com",
+            databaseURL: "https://carry-bag-pawan2-default-rtdb.firebaseio.com",
+            projectId: "carry-bag-pawan2",
+            storageBucket: "carry-bag-pawan2.firebasestorage.app",
+            messagingSenderId: "495379649115",
+            appId: "1:495379649115:web:2bdf38c22e8732fc5f257e"
+        };
+        
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+        
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // DOM Elements
+        const loadingOverlay = document.getElementById('loadingOverlay');
+        const productsGrid = document.getElementById('productsGrid');
+        const featuredProductsGrid = document.getElementById('featuredProductsGrid');
+        const searchInput = document.getElementById('searchInput');
+        const categoryFilter = document.getElementById('categoryFilter');
+        const clearFilters = document.getElementById('clearFilters');
+        const activeFilters = document.getElementById('activeFilters');
+        const productCount = document.getElementById('productCount');
+        const categoryCount = document.getElementById('categoryCount');
+        const backToTop = document.getElementById('backToTop');
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const productModal = document.getElementById('productModal');
+        const newsletterForm = document.getElementById('newsletterForm');
+        const toast = document.getElementById('toast');
+        const toastMessage = document.getElementById('toastMessage');
+        
+        // State variables
+        let allProducts = [];
+        let categories = [];
+        let filteredProducts = [];
+        let currentPage = 1;
+        const productsPerPage = 8;
+        let searchTerm = '';
+        let selectedCategory = 'all';
+        
+        // Show loading
+        function showLoading() {
+            loadingOverlay.classList.add('active');
+        }
+        
+        // Hide loading
+        function hideLoading() {
+            loadingOverlay.classList.remove('active');
+        }
+        
+        // Show toast
+        function showToast(message, type = 'success') {
+            toastMessage.textContent = message;
+            toast.className = `toast ${type} show`;
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Mobile Menu Toggle
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Back to Top Button
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // Load Business Settings from Firebase
+        function loadBusinessSettings() {
+            const settingsRef = ref(database, 'settings/business');
+            onValue(settingsRef, (snapshot) => {
+                if (snapshot.exists()) {
+                    const data = snapshot.val();
+                    
+                    // Update business name
+                    if (data.name) {
+                        document.getElementById('businessName').textContent = data.name;
+                        document.getElementById('footerBusinessName').textContent = data.name;
+                        document.getElementById('footerCopyrightName').textContent = data.name;
+                    }
+                    
+                    // Update logo
+                    if (data.logo) {
+                        document.getElementById('navLogo').src = data.logo;
+                        document.getElementById('ogImage').content = data.logo;
+                    }
+                    
+                    // Update contact info
+                    if (data.phone) {
+                        const phoneElements = document.querySelectorAll('#contactPhone, #contactPhone2, #footerPhone');
+                        phoneElements.forEach(el => el.textContent = data.phone);
+                        
+                        // Update WhatsApp link
+                        const whatsappNumber = data.phone.replace(/[^0-9]/g, '');
+                        document.getElementById('whatsappLink').href = `https://wa.me/${whatsappNumber}?text=Hello%20Pawan%20Carry%20Bags,%20I'm%20interested%20in%20your%20products`;
+                        document.getElementById('modalWhatsappLink').href = `https://wa.me/${whatsappNumber}?text=Hello%20Pawan%20Carry%20Bags,%20I'm%20interested%20in%20your%20products`;
+                        document.getElementById('modalCallLink').href = `tel:${data.phone}`;
+                    }
+                    
+                    // Update email
+                    if (data.email) {
+                        const emailElements = document.querySelectorAll('#contactEmail, #contactEmail2, #footerEmail');
+                        emailElements.forEach(el => el.textContent = data.email);
+                    }
+                    
+                    // Update address
+                    if (data.address) {
+                        document.getElementById('contactAddress').innerHTML = data.address.replace(/,/g, ',<br>');
+                        document.getElementById('footerAddress').textContent = data.address;
+                    }
+                }
+            });
+        }
+        
+        // Load Categories from Firebase
+        function loadCategories() {
+            const categoriesRef = ref(database, 'categories');
+            onValue(categoriesRef, (snapshot) => {
+                categories = [];
+                
+                if (snapshot.exists()) {
+                    const data = snapshot.val();
+                    categories = Object.values(data);
+                } else {
+                    // Default categories
+                    categories = [
+                        { id: 'non-woven', name: 'Non-woven Bags', color: '#d5f5e3' },
+                        { id: 'carry', name: 'Carry Bags', color: '#d4e6f1' },
+                        { id: 'paper', name: 'Paper Bags', color: '#fef9e7' },
+                        { id: 'plastic', name: 'Plastic Bags', color: '#fadbd8' }
+                    ];
+                }
+                
+                // Update category count
+                categoryCount.textContent = categories.length;
+                
+                // Update category filter dropdown
+                updateCategoryFilter();
+                
+                // Update footer categories
+                updateFooterCategories();
+            });
+        }
+        
+        // Update category filter dropdown
+        function updateCategoryFilter() {
+            categoryFilter.innerHTML = '<option value="all">All Categories</option>';
+            
+            categories.forEach(category => {
+                const option = document.createElement('option');
+                option.value = category.id;
+                option.textContent = category.name;
+                categoryFilter.appendChild(option);
+            });
+        }
+        
+        // Update footer categories
+        function updateFooterCategories() {
+            const footerCategories = document.getElementById('footerCategories');
+            footerCategories.innerHTML = '';
+            
+            categories.slice(0, 5).forEach(category => {
+                const li = document.createElement('li');
+                li.innerHTML = `<a href="#products" onclick="filterByCategory('${category.id}')"><i class="fas fa-chevron-right"></i> ${category.name}</a>`;
+                footerCategories.appendChild(li);
+            });
+        }
+        
+        // Filter by category from footer
+        window.filterByCategory = (categoryId) => {
+            selectedCategory = categoryId;
+            categoryFilter.value = categoryId;
+            filterProducts();
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+        };
+        
+        // Load Products from Firebase
+        function loadProducts() {
+            const productsRef = ref(database, 'products');
+            onValue(productsRef, (snapshot) => {
+                allProducts = [];
+                
+                if (snapshot.exists()) {
+                    const data = snapshot.val();
+                    allProducts = Object.values(data);
+                    
+                    // Sort by createdAt descending (newest first)
+                    allProducts.sort((a, b) => {
+                        return new Date(b.createdAt) - new Date(a.createdAt);
+                    });
+                }
+                
+                // Update product count
+                productCount.textContent = allProducts.length;
+                
+                // Apply filters and render
+                filterProducts();
+                
+                // Set featured products (first 4)
+                renderFeaturedProducts(allProducts.slice(0, 4));
+            });
+        }
+        
+        // Filter products based on search and category
+        function filterProducts() {
+            filteredProducts = allProducts.filter(product => {
+                const matchesSearch = product.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                                    product.description.toLowerCase().includes(searchTerm.toLowerCase());
+                const matchesCategory = selectedCategory === 'all' || product.category === selectedCategory;
+                
+                return matchesSearch && matchesCategory;
+            });
+            
+            // Update active filters display
+            updateActiveFilters();
+            
+            // Reset to first page
+            currentPage = 1;
+            
+            // Render products
+            renderProducts();
+            renderPagination();
+        }
+        
+        // Update active filters display
+        function updateActiveFilters() {
+            activeFilters.innerHTML = '';
+            
+            if (searchTerm) {
+                const tag = document.createElement('span');
+                tag.className = 'filter-tag';
+                tag.innerHTML = `Search: ${searchTerm} <i class="fas fa-times" onclick="removeSearchFilter()"></i>`;
+                activeFilters.appendChild(tag);
+            }
+            
+            if (selectedCategory !== 'all') {
+                const category = categories.find(c => c.id === selectedCategory);
+                const categoryName = category ? category.name : selectedCategory;
+                
+                const tag = document.createElement('span');
+                tag.className = 'filter-tag';
+                tag.innerHTML = `${categoryName} <i class="fas fa-times" onclick="removeCategoryFilter()"></i>`;
+                activeFilters.appendChild(tag);
+            }
+            
+            // Make remove functions global
+            window.removeSearchFilter = () => {
+                searchInput.value = '';
+                searchTerm = '';
+                filterProducts();
+            };
+            
+            window.removeCategoryFilter = () => {
+                categoryFilter.value = 'all';
+                selectedCategory = 'all';
+                filterProducts();
+            };
+        }
+        
+        // Get category color
+        function getCategoryColor(categoryId) {
+            const category = categories.find(c => c.id === categoryId);
+            return category ? category.color : '#d5f5e3';
+        }
+        
+        // Get category name
+        function getCategoryName(categoryId) {
+            const category = categories.find(c => c.id === categoryId);
+            return category ? category.name : categoryId;
+        }
+        
+        // Render products for current page
+        function renderProducts() {
+            const startIndex = (currentPage - 1) * productsPerPage;
+            const endIndex = startIndex + productsPerPage;
+            const productsToShow = filteredProducts.slice(startIndex, endIndex);
+            
+            if (productsToShow.length === 0) {
+                productsGrid.innerHTML = `
+                    <div class="empty-products">
+                        <i class="fas fa-box-open"></i>
+                        <h3>No Products Found</h3>
+                        <p>Try adjusting your search or filter criteria</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            productsGrid.innerHTML = productsToShow.map(product => {
+                const categoryColor = getCategoryColor(product.category);
+                const categoryName = getCategoryName(product.category);
+                
+                return `
+                    <div class="product-card" onclick="openProductModal('${product.id}')" data-aos="fade-up">
+                        <div class="product-badge">New</div>
+                        <div class="product-image">
+                            <img src="${product.imageUrl || 'https://via.placeholder.com/400x300/2ecc71/ffffff?text=Pawan+Carry+Bags'}" 
+                                 alt="${product.name}"
+                                 loading="lazy"
+                                 onerror="this.src='https://via.placeholder.com/400x300/2ecc71/ffffff?text=No+Image'">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category" data-category="${product.category}" style="--category-bg: ${categoryColor}; --category-text: ${getTextColor(categoryColor)}">${categoryName}</span>
+                            <h3>${product.name}</h3>
+                            <p class="product-description">${product.description.substring(0, 80)}${product.description.length > 80 ? '...' : ''}</p>
+                            <div class="product-meta">
+                                <span class="product-price">${product.price ? '₹' + product.price : 'Contact for price'}</span>
+                                <span class="product-stock"><i class="fas fa-box"></i> ${product.stock || 'In Stock'}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        // Get text color based on background
+        function getTextColor(bgColor) {
+            // Simple function to return dark text for light backgrounds
+            return '#27ae60';
+        }
+        
+        // Render featured products
+        function renderFeaturedProducts(products) {
+            if (products.length === 0) {
+                featuredProductsGrid.innerHTML = `
+                    <div class="empty-products">
+                        <i class="fas fa-box-open"></i>
+                        <h3>No Featured Products</h3>
+                        <p>Check back soon for our featured items</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            featuredProductsGrid.innerHTML = products.map(product => {
+                const categoryColor = getCategoryColor(product.category);
+                const categoryName = getCategoryName(product.category);
+                
+                return `
+                    <div class="product-card" onclick="openProductModal('${product.id}')" data-aos="fade-up">
+                        <div class="product-badge">Featured</div>
+                        <div class="product-image">
+                            <img src="${product.imageUrl || 'https://via.placeholder.com/400x300/2ecc71/ffffff?text=Featured'}" 
+                                 alt="${product.name}"
+                                 loading="lazy"
+                                 onerror="this.src='https://via.placeholder.com/400x300/2ecc71/ffffff?text=No+Image'">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category" data-category="${product.category}" style="--category-bg: ${categoryColor}; --category-text: ${getTextColor(categoryColor)}">${categoryName}</span>
+                            <h3>${product.name}</h3>
+                            <p class="product-description">${product.description.substring(0, 60)}...</p>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        // Render pagination
+        function renderPagination() {
+            const pagination = document.getElementById('pagination');
+            const totalPages = Math.ceil(filteredProducts.length / productsPerPage);
+            
+            if (totalPages <= 1) {
+                pagination.innerHTML = '';
+                return;
+            }
+            
+            let paginationHTML = '';
+            
+            // Previous button
+            paginationHTML += `<button class="pagination-btn" onclick="changePage(${currentPage - 1})" ${currentPage === 1 ? 'disabled' : ''}>
+                <i class="fas fa-chevron-left"></i>
+            </button>`;
+            
+            // Page numbers
+            for (let i = 1; i <= totalPages; i++) {
+                if (i === 1 || i === totalPages || (i >= currentPage - 1 && i <= currentPage + 1)) {
+                    paginationHTML += `<button class="pagination-btn ${currentPage === i ? 'active' : ''}" onclick="changePage(${i})">${i}</button>`;
+                } else if (i === currentPage - 2 || i === currentPage + 2) {
+                    paginationHTML += `<button class="pagination-btn" disabled>...</button>`;
+                }
+            }
+            
+            // Next button
+            paginationHTML += `<button class="pagination-btn" onclick="changePage(${currentPage + 1})" ${currentPage === totalPages ? 'disabled' : ''}>
+                <i class="fas fa-chevron-right"></i>
+            </button>`;
+            
+            pagination.innerHTML = paginationHTML;
+            
+            // Make changePage function global
+            window.changePage = (page) => {
+                if (page >= 1 && page <= totalPages) {
+                    currentPage = page;
+                    renderProducts();
+                    renderPagination();
+                    window.scrollTo({ top: document.getElementById('products').offsetTop - 100, behavior: 'smooth' });
+                }
+            };
+        }
+        
+        // Open product modal
+        window.openProductModal = (productId) => {
+            const product = allProducts.find(p => p.id === productId);
+            if (!product) return;
+            
+            const modalImage = document.getElementById('modalProductImage');
+            const modalTitle = document.getElementById('modalProductTitle');
+            const modalCategory = document.getElementById('modalProductCategory');
+            const modalDescription = document.getElementById('modalProductDescription');
+            const modalPrice = document.getElementById('modalProductPrice');
+            const modalStock = document.getElementById('modalProductStock');
+            
+            const categoryColor = getCategoryColor(product.category);
+            const categoryName = getCategoryName(product.category);
+            
+            modalImage.src = product.imageUrl || 'https://via.placeholder.com/800x600/2ecc71/ffffff?text=Product+Image';
+            modalTitle.textContent = product.name;
+            modalCategory.textContent = categoryName;
+            modalCategory.setAttribute('data-category', product.category);
+            modalCategory.style.setProperty('--category-bg', categoryColor);
+            modalCategory.style.setProperty('--category-text', getTextColor(categoryColor));
+            modalDescription.textContent = product.description;
+            modalPrice.textContent = product.price ? '₹' + product.price : 'Contact for price';
+            modalStock.innerHTML = product.stock ? `<i class="fas fa-check-circle"></i> ${product.stock} in stock` : '<i class="fas fa-check-circle"></i> In Stock';
+            
+            productModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        };
+        
+        // Close modal
+        const closeModal = document.querySelector('.modal-close');
+        closeModal.addEventListener('click', () => {
+            productModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === productModal) {
+                productModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Search input handler
+        searchInput.addEventListener('input', (e) => {
+            searchTerm = e.target.value;
+            filterProducts();
+        });
+        
+        // Category filter handler
+        categoryFilter.addEventListener('change', (e) => {
+            selectedCategory = e.target.value;
+            filterProducts();
+        });
+        
+        // Clear filters handler
+        clearFilters.addEventListener('click', () => {
+            searchInput.value = '';
+            categoryFilter.value = 'all';
+            searchTerm = '';
+            selectedCategory = 'all';
+            filterProducts();
+        });
+        
+        // Newsletter form handler
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = e.target.querySelector('input').value;
+            showToast('Thank you for subscribing! Check your email for updates.', 'success');
+            e.target.reset();
+        });
+        
+        // Initialize all data
+        function init() {
+            showLoading();
+            loadBusinessSettings();
+            loadCategories();
+            loadProducts();
+            
+            // Hide loading after all data is loaded (with a small delay)
+            setTimeout(() => {
+                hideLoading();
+            }, 1000);
+        }
+        
+        init();
+    </script>
+</body>
+</html>
